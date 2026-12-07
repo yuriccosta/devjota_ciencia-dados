@@ -1,0 +1,1367 @@
+{
+  "fonte": "joao-ryan-yuri-datran-fases5a14.ipynb",
+  "random_state": 42,
+  "alvo": "fatal (1 = Com Vítimas Fatais)",
+  "fase3_4_treino": {
+    "duplicatas_treino_teste": 0,
+    "fase3_tracado": [
+      {
+        "Token tracado_via": "Aclive",
+        "n_treino": 2383,
+        "Qui-Quadrado": 4.26,
+        "p_treino": "0.0389",
+        "Mantida (p<0,05)": true,
+        "Mudou vs Etapa 1": false
+      },
+      {
+        "Token tracado_via": "Curva",
+        "n_treino": 5120,
+        "Qui-Quadrado": 0.0,
+        "p_treino": "0.987",
+        "Mantida (p<0,05)": false,
+        "Mudou vs Etapa 1": false
+      },
+      {
+        "Token tracado_via": "Declive",
+        "n_treino": 3024,
+        "Qui-Quadrado": 25.5,
+        "p_treino": "4.43e-07",
+        "Mantida (p<0,05)": true,
+        "Mudou vs Etapa 1": false
+      },
+      {
+        "Token tracado_via": "Desvio Temporário",
+        "n_treino": 104,
+        "Qui-Quadrado": 0.0,
+        "p_treino": "1",
+        "Mantida (p<0,05)": false,
+        "Mudou vs Etapa 1": false
+      },
+      {
+        "Token tracado_via": "Em Obras",
+        "n_treino": 554,
+        "Qui-Quadrado": 0.69,
+        "p_treino": "0.405",
+        "Mantida (p<0,05)": false,
+        "Mudou vs Etapa 1": false
+      },
+      {
+        "Token tracado_via": "Interseção de Vias",
+        "n_treino": 1961,
+        "Qui-Quadrado": 34.3,
+        "p_treino": "4.74e-09",
+        "Mantida (p<0,05)": true,
+        "Mudou vs Etapa 1": false
+      },
+      {
+        "Token tracado_via": "Ponte",
+        "n_treino": 304,
+        "Qui-Quadrado": 9.96,
+        "p_treino": "0.0016",
+        "Mantida (p<0,05)": true,
+        "Mudou vs Etapa 1": false
+      },
+      {
+        "Token tracado_via": "Reta",
+        "n_treino": 19524,
+        "Qui-Quadrado": 12.8,
+        "p_treino": "0.000346",
+        "Mantida (p<0,05)": true,
+        "Mudou vs Etapa 1": false
+      },
+      {
+        "Token tracado_via": "Retorno Regulamentado",
+        "n_treino": 722,
+        "Qui-Quadrado": 16.86,
+        "p_treino": "4.02e-05",
+        "Mantida (p<0,05)": true,
+        "Mudou vs Etapa 1": false
+      },
+      {
+        "Token tracado_via": "Rotatória",
+        "n_treino": 655,
+        "Qui-Quadrado": 20.0,
+        "p_treino": "7.75e-06",
+        "Mantida (p<0,05)": true,
+        "Mudou vs Etapa 1": false
+      },
+      {
+        "Token tracado_via": "Túnel",
+        "n_treino": 16,
+        "Qui-Quadrado": 0.42,
+        "p_treino": "0.519",
+        "Mantida (p<0,05)": false,
+        "Mudou vs Etapa 1": false
+      },
+      {
+        "Token tracado_via": "Viaduto",
+        "n_treino": 479,
+        "Qui-Quadrado": 9.66,
+        "p_treino": "0.00188",
+        "Mantida (p<0,05)": true,
+        "Mudou vs Etapa 1": false
+      }
+    ],
+    "fase3_mudancas_vs_etapa1": [],
+    "fase4_colinearidade_perfeita": [
+      {
+        "coluna": "sentido_via_infrequent_sklearn",
+        "r_com_km_isBAD": 1.0
+      }
+    ],
+    "fase4_vif_continuas": [
+      {
+        "Variável": "veiculos_log10",
+        "VIF (treino)": 1.006
+      },
+      {
+        "Variável": "latitude",
+        "VIF (treino)": 1.169
+      },
+      {
+        "Variável": "longitude",
+        "VIF (treino)": 1.211
+      },
+      {
+        "Variável": "km",
+        "VIF (treino)": 1.042
+      },
+      {
+        "Variável": "hora",
+        "VIF (treino)": 1.002
+      },
+      {
+        "Variável": "km_isBAD",
+        "VIF (treino)": 1.002
+      }
+    ]
+  },
+  "fase5": {
+    "tabela": [
+      {
+        "variável": "hora",
+        "R² da reta sobre o LOESS": 0.012,
+        "razão máx/mín da curva": 2.57,
+        "taxa mínima": 0.0475,
+        "taxa máxima": 0.1221
+      },
+      {
+        "variável": "km",
+        "R² da reta sobre o LOESS": 0.506,
+        "razão máx/mín da curva": 3.83,
+        "taxa mínima": 0.0488,
+        "taxa máxima": 0.1868
+      },
+      {
+        "variável": "latitude",
+        "R² da reta sobre o LOESS": 0.896,
+        "razão máx/mín da curva": 2.79,
+        "taxa mínima": 0.0463,
+        "taxa máxima": 0.1291
+      },
+      {
+        "variável": "longitude",
+        "R² da reta sobre o LOESS": 0.144,
+        "razão máx/mín da curva": 2.48,
+        "taxa mínima": 0.0464,
+        "taxa máxima": 0.115
+      },
+      {
+        "variável": "veiculos",
+        "R² da reta sobre o LOESS": 0.962,
+        "razão máx/mín da curva": 5.37,
+        "taxa mínima": 0.0348,
+        "taxa máxima": 0.187
+      }
+    ],
+    "nao_lineares": [
+      "hora",
+      "km",
+      "longitude"
+    ],
+    "decisao": "modelos de árvore (Random Forest / boosting)"
+  },
+  "fase6_baselines": {
+    "most_frequent": {
+      "pr_auc": [
+        0.0731987793852807,
+        8.765688962019126e-05
+      ],
+      "f1_macro": [
+        0.4810051024616949,
+        2.3610436770001815e-05
+      ],
+      "recall_fatal": [
+        0.0,
+        0.0
+      ]
+    },
+    "prior": {
+      "pr_auc": [
+        0.0731987793852807,
+        8.765688962019126e-05
+      ],
+      "f1_macro": [
+        0.4810051024616949,
+        2.3610436770001815e-05
+      ],
+      "recall_fatal": [
+        0.0,
+        0.0
+      ]
+    },
+    "stratified": {
+      "pr_auc": [
+        0.07380801689194039,
+        0.0010567423465114797
+      ],
+      "f1_macro": [
+        0.5029662826949977,
+        0.007026472363402932
+      ],
+      "recall_fatal": [
+        0.08109490458137891,
+        0.013211724574793332
+      ]
+    },
+    "uniform": {
+      "pr_auc": [
+        0.0731987793852807,
+        8.765688962019126e-05
+      ],
+      "f1_macro": [
+        0.389066029988126,
+        0.005292563165427461
+      ],
+      "recall_fatal": [
+        0.4971984835828568,
+        0.029444772157540967
+      ]
+    }
+  },
+  "fase7": {
+    "arvore_prof5": {
+      "pr_auc": [
+        0.24075940941119614,
+        0.007514166656758045
+      ],
+      "roc_auc": [
+        0.7672483893069388,
+        0.009808179621937052
+      ],
+      "f1_macro": [
+        0.5755988732282743,
+        0.022883851434789337
+      ],
+      "recall_fatal": [
+        0.6477144509413352,
+        0.0390343882273753
+      ],
+      "precision_fatal": [
+        0.18882939182726977,
+        0.019285576895369444
+      ],
+      "f1_fatal": [
+        0.29134324772712883,
+        0.02159556863916328
+      ]
+    }
+  },
+  "fase8_te_demo": {
+    "taxa_global": 0.07319878311196854,
+    "m": 10,
+    "municipios": 1694,
+    "municipios_n1": 241,
+    "laplace_n1_nao_fatal": 0.5,
+    "suavizado_n1_nao_fatal": 0.06654434828360777
+  },
+  "fase8": {
+    "escala": {
+      "LogReg sem escala": [
+        0.290779685105954,
+        0.019545848238796765
+      ],
+      "LogReg com StandardScaler": [
+        0.2888975634774239,
+        0.018978887136537673
+      ]
+    },
+    "codificacao": {
+      "Árvore prof. 5 | OHE": [
+        0.24075940941119614,
+        0.007514166656758045
+      ],
+      "Árvore prof. 5 | TE": [
+        0.2597533102783798,
+        0.015207912349291506
+      ],
+      "Gradient Boosting | OHE": [
+        0.319625215527996,
+        0.027317490453685568
+      ],
+      "Gradient Boosting | TE": [
+        0.32283976677018644,
+        0.027694425038733952
+      ],
+      "Regressão logística | OHE": [
+        0.2989518735126046,
+        0.021575536460654646
+      ],
+      "Regressão logística | TE": [
+        0.3042909790798192,
+        0.01794712705383084
+      ]
+    },
+    "te_usado": false,
+    "ganho_medio_te": 0.009182519225529567,
+    "dp_medio": 0.018802397857032752,
+    "hora_fase_dia": {
+      "Árvore prof. 5 | hora + fase_dia": [
+        0.24075940941119614,
+        0.007514166656758045
+      ],
+      "Regressão logística | hora + fase_dia": [
+        0.2888975634774239,
+        0.018978887136537673
+      ],
+      "Árvore prof. 5 | só hora (sem fase_dia)": [
+        0.24311331078637122,
+        0.013032460967886893
+      ],
+      "Regressão logística | só hora (sem fase_dia)": [
+        0.28083012730629353,
+        0.018318541350097656
+      ],
+      "Árvore prof. 5 | só fase_dia (sem hora)": [
+        0.24312453441359363,
+        0.010802792075904661
+      ],
+      "Regressão logística | só fase_dia (sem hora)": [
+        0.2889186296145254,
+        0.01912140755738566
+      ]
+    },
+    "variante_periodo_dia": {
+      "medias_pr_auc": {
+        "hora + fase_dia": 0.26482848644431,
+        "só hora (sem fase_dia)": 0.2619717190463324,
+        "só fase_dia (sem hora)": 0.2660215820140595
+      },
+      "escolhida": "só fase_dia (sem hora)",
+      "features": {
+        "use_hora": false,
+        "use_fase_dia": true
+      }
+    }
+  },
+  "fase9": {
+    "p_km_uf": 9.6756925593103e-20,
+    "p_km_fatal": 0.051013483562476036,
+    "km_isBAD_treino": 61,
+    "clima_ignorado_treino": 339,
+    "imputacao": {
+      "Mediana + km_isBAD": [
+        0.24312453441359363,
+        0.010802792075904661
+      ],
+      "KNNImputer (k=5, com escala) + km_isBAD": [
+        0.24312453441359363,
+        0.010802792075904661
+      ],
+      "IterativeImputer + km_isBAD": [
+        0.24312453441359363,
+        0.010802792075904661
+      ]
+    }
+  },
+  "fase10": {
+    "Sem tratamento": {
+      "pr_auc": [
+        0.24657232889114855,
+        0.015253039453648242
+      ],
+      "recall_fatal": [
+        0.07348454668123112,
+        0.015741251561161695
+      ],
+      "f1_macro": [
+        0.542654533067598,
+        0.012462353451768268
+      ]
+    },
+    "class_weight balanced": {
+      "pr_auc": [
+        0.24312453441359363,
+        0.010802792075904661
+      ],
+      "recall_fatal": [
+        0.6451840904709888,
+        0.03826754367739042
+      ],
+      "f1_macro": [
+        0.5758378985842927,
+        0.02206283763121535
+      ]
+    },
+    "SMOTE dentro da fold": {
+      "pr_auc": [
+        0.23213896822800928,
+        0.01815475381659496
+      ],
+      "recall_fatal": [
+        0.2960264730450427,
+        0.048055080260716636
+      ],
+      "f1_macro": [
+        0.6453067296290544,
+        0.018931509077442593
+      ]
+    },
+    "RandomUnderSampler dentro da fold": {
+      "pr_auc": [
+        0.21786982511343767,
+        0.017476508707000092
+      ],
+      "recall_fatal": [
+        0.6867621923793613,
+        0.0342979734248071
+      ],
+      "f1_macro": [
+        0.5414629782588073,
+        0.019401443587476492
+      ]
+    },
+    "distribuicao_treino": {
+      "nao_fatal": 24981,
+      "fatal": 1973,
+      "razao_maioria_minoria": 12.66
+    },
+    "limiar_oof": {
+      "limiar": 0.09322033898305085,
+      "recall_fatal": 0.6016218955904714,
+      "f1_macro": 0.6030060559770732
+    }
+  },
+  "fase11": {
+    "arvore": {
+      "modelo": "Arvore de Decisao",
+      "n_iter": 80,
+      "melhores_parametros": {
+        "sampler": "nenhum",
+        "clf__min_samples_split": 100,
+        "clf__min_samples_leaf": 25,
+        "clf__max_depth": 5,
+        "clf__criterion": "gini",
+        "clf__class_weight": null,
+        "clf__ccp_alpha": 0.0
+      },
+      "pr_auc_val_mean": 0.25899588764198134,
+      "pr_auc_val_std": 0.02018394065769988,
+      "pr_auc_train_mean": 0.2962385512732007,
+      "gap_treino_validacao": 0.037242663631219364,
+      "tempo_busca_s": 61.0
+    },
+    "gradient_boosting": {
+      "modelo": "Gradient Boosting (HistGB)",
+      "n_iter": 30,
+      "melhores_parametros": {
+        "clf__class_weight": "balanced",
+        "clf__l2_regularization": 0.9756194291174574,
+        "clf__learning_rate": 0.10394734163783549,
+        "clf__max_depth": null,
+        "clf__max_iter": 300,
+        "clf__max_leaf_nodes": 15,
+        "clf__min_samples_leaf": 143,
+        "sampler": "nenhum"
+      },
+      "pr_auc_val_mean": 0.31895562849610604,
+      "pr_auc_val_std": 0.02749244457263131,
+      "pr_auc_train_mean": 0.3771676986649671,
+      "gap_treino_validacao": 0.05821207016886104,
+      "tempo_busca_s": 74.6
+    },
+    "random_forest": {
+      "modelo": "Random Forest",
+      "n_iter": 16,
+      "melhores_parametros": {
+        "sampler": "nenhum",
+        "clf__n_estimators": 400,
+        "clf__min_samples_leaf": 5,
+        "clf__max_features": "sqrt",
+        "clf__max_depth": 16,
+        "clf__class_weight": "balanced"
+      },
+      "pr_auc_val_mean": 0.31561606341195114,
+      "pr_auc_val_std": 0.020626132963346467,
+      "pr_auc_train_mean": 0.5530886502433553,
+      "gap_treino_validacao": 0.23747258683140415,
+      "tempo_busca_s": 148.5
+    },
+    "regressao_logistica": {
+      "modelo": "Regressao Logistica (L2)",
+      "n_iter": 10,
+      "melhores_parametros": {
+        "clf__C": 0.679657809075816,
+        "clf__class_weight": null,
+        "clf__penalty": "l2"
+      },
+      "pr_auc_val_mean": 0.30015758225823874,
+      "pr_auc_val_std": 0.02276176717987486,
+      "pr_auc_train_mean": 0.3266499426528584,
+      "gap_treino_validacao": 0.026492360394619663,
+      "tempo_busca_s": 11.4
+    },
+    "diagnostico_treino_validacao": [
+      {
+        "Modelo": "Arvore de Decisao",
+        "PR-AUC treino": 0.2962,
+        "PR-AUC validação": "0.2590 +- 0.0202",
+        "Gap": 0.0372,
+        "Diagnóstico": "ajuste equilibrado (gap pequeno)"
+      },
+      {
+        "Modelo": "Gradient Boosting (HistGB)",
+        "PR-AUC treino": 0.3772,
+        "PR-AUC validação": "0.3190 +- 0.0275",
+        "Gap": 0.0582,
+        "Diagnóstico": "overfitting moderado"
+      },
+      {
+        "Modelo": "Random Forest",
+        "PR-AUC treino": 0.5531,
+        "PR-AUC validação": "0.3156 +- 0.0206",
+        "Gap": 0.2375,
+        "Diagnóstico": "overfitting (gap alto)"
+      },
+      {
+        "Modelo": "Regressao Logistica (L2)",
+        "PR-AUC treino": 0.3266,
+        "PR-AUC validação": "0.3002 +- 0.0228",
+        "Gap": 0.0265,
+        "Diagnóstico": "ajuste equilibrado (gap pequeno)"
+      }
+    ],
+    "curva_validacao": {
+      "max_depth": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        12,
+        16,
+        20
+      ],
+      "val_regularizada": [
+        0.1943,
+        0.2217,
+        0.2516,
+        0.259,
+        0.2638,
+        0.2668,
+        0.2625,
+        0.2601,
+        0.2562,
+        0.254
+      ],
+      "val_sem_poda": [
+        0.1943,
+        0.2209,
+        0.2485,
+        0.2466,
+        0.2425,
+        0.222,
+        0.1994,
+        0.173,
+        0.1426,
+        0.1234
+      ],
+      "treino_sem_poda": [
+        0.1938,
+        0.2337,
+        0.2713,
+        0.3081,
+        0.3473,
+        0.4405,
+        0.5418,
+        0.6394,
+        0.8048,
+        0.9238
+      ]
+    },
+    "cv_aninhada_arvore": {
+      "mean": 0.254,
+      "std": 0.027
+    }
+  },
+  "fase12_cv": {
+    "esquema": "RepeatedStratifiedKFold(n_splits=5, n_repeats=3, random_state=42)",
+    "n_folds": 15,
+    "modelos": {
+      "Dummy (most_frequent)": {
+        "pr_auc_mean": 0.0731987793852807,
+        "pr_auc_std": 8.765688962019126e-05,
+        "roc_auc_mean": 0.5,
+        "f1_macro_mean": 0.4810051024616949,
+        "recall_fatal_mean": 0.0,
+        "recall_fatal_std": 0.0,
+        "gap_treino_validacao": 3.4938022475117236e-09,
+        "tempo_ajuste_s": 0.00844572385152181,
+        "preprocessamento": "—",
+        "balanceamento": "—"
+      },
+      "Arvore de Decisao": {
+        "pr_auc_mean": 0.26094690681268384,
+        "pr_auc_std": 0.020583790840348868,
+        "roc_auc_mean": 0.7748548298924062,
+        "f1_macro_mean": 0.541989147257026,
+        "recall_fatal_mean": 0.07196127567521259,
+        "recall_fatal_std": 0.0262299541755563,
+        "gap_treino_validacao": 0.035099556425086276,
+        "tempo_ajuste_s": 0.7016742547353109,
+        "preprocessamento": "OHE",
+        "balanceamento": "nenhum"
+      },
+      "Gradient Boosting (HistGB)": {
+        "pr_auc_mean": 0.31639371622371393,
+        "pr_auc_std": 0.030154600991415172,
+        "roc_auc_mean": 0.8136985100141575,
+        "f1_macro_mean": 0.5862764216673073,
+        "recall_fatal_mean": 0.6960633125575618,
+        "recall_fatal_std": 0.021668253638355842,
+        "gap_treino_validacao": 0.05840231995066386,
+        "tempo_ajuste_s": 4.921261501312256,
+        "preprocessamento": "OHE",
+        "balanceamento": "nenhum"
+      },
+      "Random Forest": {
+        "pr_auc_mean": 0.3174872827246741,
+        "pr_auc_std": 0.029081685592069053,
+        "roc_auc_mean": 0.8129353187488376,
+        "f1_macro_mean": 0.6199946956918575,
+        "recall_fatal_mean": 0.6136092013108012,
+        "recall_fatal_std": 0.02589263013459878,
+        "gap_treino_validacao": 0.23577879745484986,
+        "tempo_ajuste_s": 15.42772544225057,
+        "preprocessamento": "OHE",
+        "balanceamento": "nenhum"
+      },
+      "Regressao Logistica (L2)": {
+        "pr_auc_mean": 0.3014681259011568,
+        "pr_auc_std": 0.02516515625701632,
+        "roc_auc_mean": 0.8094991663460038,
+        "f1_macro_mean": 0.5609842040114298,
+        "recall_fatal_mean": 0.09527897363404657,
+        "recall_fatal_std": 0.013855133091839457,
+        "gap_treino_validacao": 0.024942350371754962,
+        "tempo_ajuste_s": 1.4570452372233074,
+        "preprocessamento": "OHE + StandardScaler",
+        "balanceamento": "nenhum"
+      }
+    },
+    "wilcoxon_segundo_vs_arvore": {
+      "W": 0.0,
+      "p": 6.103515625e-05,
+      "diferenca_media_pr_auc": 0.055446809411030126
+    },
+    "nadeau_bengio_segundo_vs_arvore": {
+      "t": 5.086260505263333,
+      "p": 0.00016583975334140083
+    },
+    "friedman": {
+      "chi2": 34.44,
+      "p": 1.5996409352966816e-07,
+      "ranks_medios": {
+        "Arvore de Decisao": 4.0,
+        "Gradient Boosting (HistGB)": 1.5333333333333334,
+        "Random Forest": 1.7333333333333334,
+        "Regressao Logistica (L2)": 2.7333333333333334
+      }
+    },
+    "nemenyi_p": {
+      "Arvore de Decisao": {
+        "Arvore de Decisao": 1.0,
+        "Gradient Boosting (HistGB)": 9.992029694760873e-07,
+        "Random Forest": 9.05880817658744e-06,
+        "Regressao Logistica (L2)": 0.03627025196828504
+      },
+      "Gradient Boosting (HistGB)": {
+        "Arvore de Decisao": 9.992029694760873e-07,
+        "Gradient Boosting (HistGB)": 1.0,
+        "Random Forest": 0.9743485670466667,
+        "Regressao Logistica (L2)": 0.05319457543950579
+      },
+      "Random Forest": {
+        "Arvore de Decisao": 9.05880817658744e-06,
+        "Gradient Boosting (HistGB)": 0.9743485670466667,
+        "Random Forest": 1.0,
+        "Regressao Logistica (L2)": 0.14627148104765986
+      },
+      "Regressao Logistica (L2)": {
+        "Arvore de Decisao": 0.03627025196828504,
+        "Gradient Boosting (HistGB)": 0.05319457543950579,
+        "Random Forest": 0.14627148104765986,
+        "Regressao Logistica (L2)": 1.0
+      }
+    },
+    "segundo_modelo": "Gradient Boosting (HistGB)",
+    "dentro_de_1dp": false,
+    "campeao": "Gradient Boosting (HistGB)",
+    "motivo_campeao": "maior PR-AUC, com diferença significativa no Wilcoxon e no Nadeau-Bengio"
+  },
+  "fase12_limiar": {
+    "Arvore de Decisao": 0.09375,
+    "Gradient Boosting (HistGB)": 0.5643355512834183
+  },
+  "fase12_teste": {
+    "n_teste": 6739,
+    "n_fatais_teste": 493,
+    "avaliado_uma_vez": true,
+    "campeao": "Gradient Boosting (HistGB)",
+    "segundo_modelo": "Gradient Boosting (HistGB)",
+    "modelos": {
+      "Arvore de Decisao": {
+        "pr_auc": 0.29314623110488375,
+        "roc_auc": 0.7738128873066998,
+        "limiar": 0.09375,
+        "recall_fatal": 0.6105476673427992,
+        "precisao_fatal": 0.21546170365068004,
+        "f1_fatal": 0.31851851851851853,
+        "f2_fatal": 0.44672009498367465,
+        "f1_macro": 0.6036845267773814,
+        "acuracia": 0.8088737201365188,
+        "recall_fatal_limiar05": 0.15618661257606492,
+        "precisao_fatal_limiar05": 0.4935897435897436
+      },
+      "Gradient Boosting (HistGB)": {
+        "pr_auc": 0.33148347645381354,
+        "roc_auc": 0.8183959031954893,
+        "limiar": 0.5643355512834183,
+        "recall_fatal": 0.6247464503042597,
+        "precisao_fatal": 0.22126436781609196,
+        "f1_fatal": 0.32679045092838194,
+        "f2_fatal": 0.4577883472057075,
+        "f1_macro": 0.608663922091466,
+        "acuracia": 0.8116931295444428,
+        "recall_fatal_limiar05": 0.6997971602434077,
+        "precisao_fatal_limiar05": 0.1977077363896848
+      },
+      "Dummy (most_frequent)": {
+        "pr_auc": 0.07315625463718653,
+        "recall_fatal": 0.0,
+        "f1_macro": 0.4810165575664228
+      }
+    },
+    "mcnemar": {
+      "arvore_certa_segundo_errado": 326,
+      "arvore_errada_segundo_certo": 345,
+      "p": 0.4871571587436001
+    },
+    "ic95_pr_auc_campeao": [
+      0.2910248473429087,
+      0.3794979346032579
+    ],
+    "matriz_confusao_campeao": {
+      "classes": [
+        "nao_fatal",
+        "fatal"
+      ],
+      "contagens": [
+        [
+          5162,
+          1084
+        ],
+        [
+          185,
+          308
+        ]
+      ]
+    },
+    "relatorio_por_classe": {
+      "Arvore de Decisao": {
+        "Não fatal": {
+          "precision": 0.9640584050917259,
+          "recall": 0.824527697726545,
+          "f1-score": 0.8888505350362443,
+          "support": 6246.0
+        },
+        "Fatal": {
+          "precision": 0.21546170365068004,
+          "recall": 0.6105476673427992,
+          "f1-score": 0.31851851851851853,
+          "support": 493.0
+        },
+        "accuracy": 0.8088737201365188,
+        "macro avg": {
+          "precision": 0.5897600543712029,
+          "recall": 0.7175376825346721,
+          "f1-score": 0.6036845267773814,
+          "support": 6739.0
+        },
+        "weighted avg": {
+          "precision": 0.9092938741805469,
+          "recall": 0.8088737201365188,
+          "f1-score": 0.8471271808081334,
+          "support": 6739.0
+        }
+      },
+      "Gradient Boosting (HistGB)": {
+        "Não fatal": {
+          "precision": 0.9654011595287076,
+          "recall": 0.8264489273134806,
+          "f1-score": 0.8905373932545502,
+          "support": 6246.0
+        },
+        "Fatal": {
+          "precision": 0.22126436781609196,
+          "recall": 0.6247464503042597,
+          "f1-score": 0.32679045092838194,
+          "support": 493.0
+        },
+        "accuracy": 0.8116931295444428,
+        "macro avg": {
+          "precision": 0.5933327636723998,
+          "recall": 0.7255976888088702,
+          "f1-score": 0.608663922091466,
+          "support": 6739.0
+        },
+        "weighted avg": {
+          "precision": 0.9109628989092805,
+          "recall": 0.8116931295444428,
+          "f1-score": 0.8492957783908018,
+          "support": 6739.0
+        }
+      }
+    },
+    "perfil_erros_fatais": {
+      "tipo_acidente": [
+        {
+          "tipo_acidente": "Colisão lateral mesmo sentido",
+          "mean": 0.182,
+          "count": 22
+        },
+        {
+          "tipo_acidente": "Colisão com objeto",
+          "mean": 0.222,
+          "count": 27
+        },
+        {
+          "tipo_acidente": "Saída de leito carroçável",
+          "mean": 0.255,
+          "count": 47
+        }
+      ],
+      "fase_dia": [
+        {
+          "fase_dia": "Pleno dia",
+          "mean": 0.448,
+          "count": 194
+        },
+        {
+          "fase_dia": "Amanhecer",
+          "mean": 0.725,
+          "count": 40
+        },
+        {
+          "fase_dia": "Plena Noite",
+          "mean": 0.741,
+          "count": 228
+        }
+      ],
+      "uso_solo": [
+        {
+          "uso_solo": "Sim",
+          "mean": 0.496,
+          "count": 133
+        },
+        {
+          "uso_solo": "Não",
+          "mean": 0.672,
+          "count": 360
+        }
+      ]
+    },
+    "negocio": {
+      "recall_fatal": 0.6247464503042597,
+      "precisao_fatal": 0.22126436781609196,
+      "alarmes_falsos_por_acerto": 3.5194805194805197
+    }
+  },
+  "fase13": {
+    "arvore": {
+      "profundidade": 5,
+      "folhas": 28,
+      "regras_top3_niveis": "|--- tipo_acidente_Colisão frontal <= 0.50\n|   |--- tipo_acidente_Atropelamento de Pedestre <= 0.50\n|   |   |--- latitude <= -15.42\n|   |   |   |--- veiculos_log10 <= 0.54\n|   |   |   |   |--- truncated branch of depth 2\n|   |   |   |--- veiculos_log10 >  0.54\n|   |   |   |   |--- truncated branch of depth 2\n|   |   |--- latitude >  -15.42\n|   |   |   |--- uso_solo_Sim <= 0.50\n|   |   |   |   |--- truncated branch of depth 2\n|   |   |   |--- uso_solo_Sim >  0.50\n|   |   |   |   |--- truncated branch of depth 2\n|   |--- tipo_acidente_Atropelamento de Pedestre >  0.50\n|   |   |--- causa_acidente_Pedestre andava na pista <= 0.50\n|   |   |   |--- veiculos_log10 <= 0.54\n|   |   |   |   |--- truncated branch of depth 2\n|   |   |   |--- veiculos_log10 >  0.54\n|   |   |   |   |--- truncated branch of depth 2\n|   |   |--- causa_acidente_Pedestre andava na pista >  0.50\n|   |   |   |--- fase_dia_Pleno dia <= 0.50\n|   |   |   |   |--- truncated branch of depth 2\n|   |   |   |--- fase_dia_Pleno dia >  0.50\n|   |   |   |   |--- class: 0\n|--- tipo_acidente_Colisão frontal >  0.50\n|   |--- uso_solo_Sim <= 0.50\n|   |   |--- veiculos_log10 <= 0.54\n|   |   |   |--- latitude <= -20.23\n|   |   |   |   |--- truncated branch of depth 2\n|   |   |   |--- latitude >  -20.23\n|   |   |   |   |--- truncated branch of depth 2\n|   |   |--- veiculos_log10 >  0.54\n|   |   |   |--- causa_acidente_Transitar na contramão <= 0.50\n|   |   |   |   |--- truncated branch of depth 2\n|   |   |   |--- causa_acidente_Transitar na contramão >  0.50\n|   |   |   |   |--- truncated branch of depth 2\n|   |--- uso_solo_Sim >  0.50\n|   |   |--- veiculos_log10 <= 0.54\n|   |   |   |--- latitude <= -5.11\n|   |   |   |   |--- truncated branch of depth 2\n|   |   |   |--- latitude >  -5.11\n|   |   |   |   |--- class: 0\n|   |   |--- veiculos_log10 >  0.54\n|   |   |   |--- longitude <= -44.32\n|   |   |   |   |--- class: 0\n|   |   |   |--- longitude >  -44.32\n|   |   |   |   |--- class: 0\n",
+      "importancia_impureza_top10": {
+        "tipo_acidente_Colisão frontal": 0.3981190321077962,
+        "tipo_acidente_Atropelamento de Pedestre": 0.22613016271082653,
+        "uso_solo_Sim": 0.09423420823479509,
+        "veiculos_log10": 0.08663513704104306,
+        "latitude": 0.0671473397534215,
+        "causa_acidente_Pedestre andava na pista": 0.030232197369645622,
+        "fase_dia_Plena Noite": 0.020254014427676964,
+        "causa_acidente_Transitar na contramão": 0.01925924357397924,
+        "longitude": 0.016353635258743764,
+        "tipo_pista_Simples": 0.01579388529140441
+      }
+    },
+    "permutacao": {
+      "Arvore de Decisao": {
+        "tipo_acidente": {
+          "media": 0.15565535164207722,
+          "dp": 0.004970159389156025
+        },
+        "uso_solo": {
+          "media": 0.02892885789087187,
+          "dp": 0.007160532493670241
+        },
+        "latitude": {
+          "media": 0.0273684025607042,
+          "dp": 0.0076020967402289676
+        },
+        "veiculos": {
+          "media": 0.025820222772830193,
+          "dp": 0.004765017807032848
+        },
+        "causa_acidente": {
+          "media": 0.012672706504714321,
+          "dp": 0.002437553116209586
+        },
+        "longitude": {
+          "media": 0.009008039632031995,
+          "dp": 0.0014072850300912174
+        },
+        "fase_dia": {
+          "media": 0.00558414983633494,
+          "dp": 0.002155152485635048
+        },
+        "dia_semana": {
+          "media": 0.004480036421091027,
+          "dp": 0.0025360826395080124
+        },
+        "tipo_pista": {
+          "media": 0.001777372322994747,
+          "dp": 0.0005422868354184994
+        },
+        "uf": {
+          "media": 0.0003707835633729617,
+          "dp": 0.0003592010627151508
+        }
+      },
+      "Gradient Boosting (HistGB)": {
+        "tipo_acidente": {
+          "media": 0.15831429584065598,
+          "dp": 0.008465229449488899
+        },
+        "veiculos": {
+          "media": 0.048886008521401327,
+          "dp": 0.008920625608684762
+        },
+        "uso_solo": {
+          "media": 0.03153429015636782,
+          "dp": 0.007902102547455877
+        },
+        "causa_acidente": {
+          "media": 0.022583287487094105,
+          "dp": 0.0063324942280678816
+        },
+        "latitude": {
+          "media": 0.0181881639916578,
+          "dp": 0.006419530240512277
+        },
+        "fase_dia": {
+          "media": 0.014612242047914087,
+          "dp": 0.004876982908590084
+        },
+        "municipio": {
+          "media": 0.010521730018541259,
+          "dp": 0.0032156756417490435
+        },
+        "longitude": {
+          "media": 0.007261925258746549,
+          "dp": 0.002727909815744183
+        },
+        "uf": {
+          "media": 0.005323667675223737,
+          "dp": 0.003466381807787725
+        },
+        "km": {
+          "media": 0.0021648122064910624,
+          "dp": 0.002730240720475825
+        }
+      }
+    },
+    "permutacao_todas": {
+      "Arvore de Decisao": {
+        "tipo_acidente": {
+          "media": 0.15565535164207722,
+          "dp": 0.004970159389156025
+        },
+        "uso_solo": {
+          "media": 0.02892885789087187,
+          "dp": 0.007160532493670241
+        },
+        "latitude": {
+          "media": 0.0273684025607042,
+          "dp": 0.0076020967402289676
+        },
+        "veiculos": {
+          "media": 0.025820222772830193,
+          "dp": 0.004765017807032848
+        },
+        "causa_acidente": {
+          "media": 0.012672706504714321,
+          "dp": 0.002437553116209586
+        },
+        "longitude": {
+          "media": 0.009008039632031995,
+          "dp": 0.0014072850300912174
+        },
+        "fase_dia": {
+          "media": 0.00558414983633494,
+          "dp": 0.002155152485635048
+        },
+        "dia_semana": {
+          "media": 0.004480036421091027,
+          "dp": 0.0025360826395080124
+        },
+        "tipo_pista": {
+          "media": 0.001777372322994747,
+          "dp": 0.0005422868354184994
+        },
+        "uf": {
+          "media": 0.0003707835633729617,
+          "dp": 0.0003592010627151508
+        },
+        "br": {
+          "media": 0.0,
+          "dp": 0.0
+        },
+        "municipio": {
+          "media": 0.0,
+          "dp": 0.0
+        },
+        "sentido_via": {
+          "media": 0.0,
+          "dp": 0.0
+        },
+        "condicao_metereologica": {
+          "media": 0.0,
+          "dp": 0.0
+        },
+        "tracado_via": {
+          "media": 0.0,
+          "dp": 0.0
+        },
+        "km": {
+          "media": -0.0038481309214429384,
+          "dp": 0.002611478476326987
+        }
+      },
+      "Gradient Boosting (HistGB)": {
+        "tipo_acidente": {
+          "media": 0.15831429584065598,
+          "dp": 0.008465229449488899
+        },
+        "veiculos": {
+          "media": 0.048886008521401327,
+          "dp": 0.008920625608684762
+        },
+        "uso_solo": {
+          "media": 0.03153429015636782,
+          "dp": 0.007902102547455877
+        },
+        "causa_acidente": {
+          "media": 0.022583287487094105,
+          "dp": 0.0063324942280678816
+        },
+        "latitude": {
+          "media": 0.0181881639916578,
+          "dp": 0.006419530240512277
+        },
+        "fase_dia": {
+          "media": 0.014612242047914087,
+          "dp": 0.004876982908590084
+        },
+        "municipio": {
+          "media": 0.010521730018541259,
+          "dp": 0.0032156756417490435
+        },
+        "longitude": {
+          "media": 0.007261925258746549,
+          "dp": 0.002727909815744183
+        },
+        "uf": {
+          "media": 0.005323667675223737,
+          "dp": 0.003466381807787725
+        },
+        "km": {
+          "media": 0.0021648122064910624,
+          "dp": 0.002730240720475825
+        },
+        "condicao_metereologica": {
+          "media": 0.0021377397698827127,
+          "dp": 0.0022427995473044424
+        },
+        "tipo_pista": {
+          "media": 0.0019174197157853568,
+          "dp": 0.0005835722960948728
+        },
+        "br": {
+          "media": 0.0014189888354826541,
+          "dp": 0.003730773731517552
+        },
+        "sentido_via": {
+          "media": -0.00010065132926761477,
+          "dp": 0.0012672284941343235
+        },
+        "dia_semana": {
+          "media": -0.00014684788429387697,
+          "dp": 0.002079112171015558
+        },
+        "tracado_via": {
+          "media": -0.0004866769616066746,
+          "dp": 0.004351368695827393
+        }
+      }
+    },
+    "pdp_categorico_p_fatal": {
+      "Arvore de Decisao": {
+        "fase_dia": {
+          "Pleno dia": 0.0600804197490433,
+          "Plena Noite": 0.07845002458700444,
+          "Anoitecer": 0.06247776303593883,
+          "Amanhecer": 0.06247776303593883
+        },
+        "condicao_metereologica": {
+          "Céu Claro": 0.06752881095006005,
+          "Nublado": 0.06868926502642744,
+          "Chuva": 0.06752881095006005,
+          "Sol": 0.06752881095006005,
+          "Garoa/Chuvisco": 0.06752881095006005
+        },
+        "tracado_via": {
+          "Reta": 0.06774639608937894,
+          "Declive": 0.06774639608937894,
+          "Interseção de Vias": 0.06774639608937894,
+          "Sem flag ativa": 0.06774639608937894
+        }
+      },
+      "Gradient Boosting (HistGB)": {
+        "fase_dia": {
+          "Pleno dia": 0.29071081560792067,
+          "Plena Noite": 0.4137190706362556,
+          "Anoitecer": 0.34322108339884577,
+          "Amanhecer": 0.40152273555431667
+        },
+        "condicao_metereologica": {
+          "Céu Claro": 0.3466059088214315,
+          "Nublado": 0.34770745464300806,
+          "Chuva": 0.3239001475411704,
+          "Sol": 0.3446132761426732,
+          "Garoa/Chuvisco": 0.3034013825330627
+        },
+        "tracado_via": {
+          "Reta": 0.3454747292508134,
+          "Declive": 0.3666574015966036,
+          "Interseção de Vias": 0.31864409775106267,
+          "Sem flag ativa": 0.3325240564710066
+        }
+      }
+    },
+    "hipoteses": [
+      {
+        "Hipótese": "H1a",
+        "Variável": "condicao_metereologica",
+        "Queda PR-AUC Arvore de Decisao": 0.0,
+        "Relevante Arvore de Decisao": false,
+        "Queda PR-AUC Gradient Boosting": 0.0021,
+        "Relevante Gradient Boosting": false
+      },
+      {
+        "Hipótese": "H1a",
+        "Variável": "tracado_via",
+        "Queda PR-AUC Arvore de Decisao": 0.0,
+        "Relevante Arvore de Decisao": false,
+        "Queda PR-AUC Gradient Boosting": -0.0005,
+        "Relevante Gradient Boosting": false
+      },
+      {
+        "Hipótese": "H2",
+        "Variável": "fase_dia",
+        "Queda PR-AUC Arvore de Decisao": 0.0056,
+        "Relevante Arvore de Decisao": true,
+        "Queda PR-AUC Gradient Boosting": 0.0146,
+        "Relevante Gradient Boosting": true
+      },
+      {
+        "Hipótese": "H2",
+        "Variável": "veiculos",
+        "Queda PR-AUC Arvore de Decisao": 0.0258,
+        "Relevante Arvore de Decisao": true,
+        "Queda PR-AUC Gradient Boosting": 0.0489,
+        "Relevante Gradient Boosting": true
+      },
+      {
+        "Hipótese": "H3",
+        "Variável": "uf",
+        "Queda PR-AUC Arvore de Decisao": 0.0004,
+        "Relevante Arvore de Decisao": false,
+        "Queda PR-AUC Gradient Boosting": 0.0053,
+        "Relevante Gradient Boosting": false
+      },
+      {
+        "Hipótese": "H3",
+        "Variável": "tipo_acidente",
+        "Queda PR-AUC Arvore de Decisao": 0.1557,
+        "Relevante Arvore de Decisao": true,
+        "Queda PR-AUC Gradient Boosting": 0.1583,
+        "Relevante Gradient Boosting": true
+      },
+      {
+        "Hipótese": "H4",
+        "Variável": "uf",
+        "Queda PR-AUC Arvore de Decisao": 0.0004,
+        "Relevante Arvore de Decisao": false,
+        "Queda PR-AUC Gradient Boosting": 0.0053,
+        "Relevante Gradient Boosting": false
+      },
+      {
+        "Hipótese": "H4",
+        "Variável": "latitude",
+        "Queda PR-AUC Arvore de Decisao": 0.0274,
+        "Relevante Arvore de Decisao": true,
+        "Queda PR-AUC Gradient Boosting": 0.0182,
+        "Relevante Gradient Boosting": true
+      },
+      {
+        "Hipótese": "H4",
+        "Variável": "longitude",
+        "Queda PR-AUC Arvore de Decisao": 0.009,
+        "Relevante Arvore de Decisao": true,
+        "Queda PR-AUC Gradient Boosting": 0.0073,
+        "Relevante Gradient Boosting": true
+      },
+      {
+        "Hipótese": "H4",
+        "Variável": "tipo_acidente",
+        "Queda PR-AUC Arvore de Decisao": 0.1557,
+        "Relevante Arvore de Decisao": true,
+        "Queda PR-AUC Gradient Boosting": 0.1583,
+        "Relevante Gradient Boosting": true
+      }
+    ]
+  },
+  "fase14": {
+    "versoes": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "imbalanced-learn": "0.14.2",
+      "scikit-posthocs": "0.18.0",
+      "statsmodels": "0.15.0",
+      "matplotlib": "3.11.1",
+      "python": "3.14.7"
+    },
+    "colunas_matriz_final": 166,
+    "categorias_agrupadas": 1794,
+    "categorias_totais": 1941,
+    "km_isBAD_treino": 61,
+    "periodo_do_dia": "fase_dia (4 dummies)",
+    "quadro_descarte": [
+      {
+        "Fase": "0",
+        "Item": "pessoas, mortos, feridos_leves, feridos_graves, ilesos, ignorados, feridos",
+        "Ação": "Descartadas (7)",
+        "Motivo": "Vazamento: contagens do desfecho que definem o alvo"
+      },
+      {
+        "Fase": "0",
+        "Item": "id, regional, delegacia, uop",
+        "Ação": "Descartadas (4)",
+        "Motivo": "Metadados administrativos da PRF"
+      },
+      {
+        "Fase": "1",
+        "Item": "horario",
+        "Ação": "Vira hora (0–23)",
+        "Motivo": "Hora cheia captura o ciclo do dia"
+      },
+      {
+        "Fase": "1",
+        "Item": "data_inversa",
+        "Ação": "Descartada",
+        "Motivo": "Data bruta (7 meses de 2026); sem sazonalidade anual completa"
+      },
+      {
+        "Fase": "1",
+        "Item": "classificacao_acidente (1 nulo)",
+        "Ação": "Linha removida; alvo vira binário (fatal)",
+        "Motivo": "33.694 -> 33.693 amostras; fatal = 7,3%"
+      },
+      {
+        "Fase": "8",
+        "Item": "hora",
+        "Ação": "Descartada em bloco",
+        "Motivo": "Decisão por CV (PR-AUC médio): hora + fase_dia: 0.2648, só hora (sem fase_dia): 0.2620, só fase_dia (sem hora): 0.2660; escolha: só fase_dia (sem hora)"
+      },
+      {
+        "Fase": "8",
+        "Item": "dummies isoladas (ex.: fase_dia Plena Noite)",
+        "Ação": "NÃO removidas",
+        "Motivo": "Grupo de dummies entra ou sai inteiro; VIF só importa para o modelo linear, que usa L2"
+      },
+      {
+        "Fase": "3",
+        "Item": "tracado_curva, desvio_temporario, em_obras, tunel",
+        "Ação": "Flags não criadas",
+        "Motivo": "Refeito só em X_train (p >= 0,05 confirmado sem vazamento; sem mudança vs. Etapa 1)"
+      },
+      {
+        "Fase": "4",
+        "Item": "sentido_via_infrequent_sklearn (Não Informado, 61 linhas)",
+        "Ação": "Descartada no Pipeline",
+        "Motivo": "Colinearidade perfeita (|r| = 1,0) com km_isBAD, reconfirmada só em X_train"
+      },
+      {
+        "Fase": "8",
+        "Item": "km_isBAD, veiculos_log10, br_cat, 8 flags tracado_*",
+        "Ação": "Criadas",
+        "Motivo": "Sentinela de km/br; assimetria de veículos; traçado multirrótulo"
+      },
+      {
+        "Fase": "8",
+        "Item": "1794 categorias raras (de 1941), inclusive municípios",
+        "Ação": "Agrupadas (OHE min_frequency=0,005)",
+        "Motivo": "Categoria rara vira coluna quase constante"
+      },
+      {
+        "Fase": "9",
+        "Item": "km ausente/sentinela (61 linhas no treino)",
+        "Ação": "Mediana + km_isBAD",
+        "Motivo": "MCAR rejeitado (uf: p = 1e-19); imputadores empatam"
+      },
+      {
+        "Fase": "9",
+        "Item": "Dados sintéticos (CTGAN/TVAE)",
+        "Ação": "Não usados",
+        "Motivo": "N = 26.954 basta; geradores distorcem relações geográficas"
+      },
+      {
+        "Fase": "10",
+        "Item": "Reamostragem",
+        "Ação": "Só dentro do ImbPipeline",
+        "Motivo": "Não vaza para validação nem teste"
+      },
+      {
+        "Fase": "14",
+        "Item": "Matriz final (período do dia: fase_dia (4 dummies))",
+        "Ação": "166 colunas",
+        "Motivo": "Ajustada só no treino"
+      }
+    ]
+  }
+}
